@@ -41,6 +41,7 @@ fbq('track', 'PageView');
     width: 100%;
     min-height: 100svh;
     overflow: hidden;
+    background: #1a0a28;
   }
 
   .hero-img {
@@ -48,9 +49,12 @@ fbq('track', 'PageView');
     inset: 0;
     width: 100%;
     height: 100%;
-    object-fit: cover;
-    object-position: center 15%;
+    object-fit: contain;
+    object-position: center center;
+    transition: opacity 1.2s ease;
   }
+
+  .hero-img.hidden { opacity: 0; }
 
   .hero-overlay {
     position: absolute;
@@ -594,10 +598,13 @@ fbq('track', 'PageView');
 <body>
 
 <!-- ── HERO ─────────────────────────────────────────── -->
-<section class="hero">
-  <img class="hero-img"
-    src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&w=1200&q=90"
-    alt="Gestante sorrindo" />
+<section class="hero" style="background:#1a0a28;">
+  <img class="hero-img" id="hero-img-1"
+    src="https://images.pexels.com/photos/32103051/pexels-photo-32103051.jpeg?auto=compress&w=1200&q=90"
+    alt="Mãe com bebê sorrindo" />
+  <img class="hero-img hidden" id="hero-img-2"
+    src="https://images.pexels.com/photos/2310776/pexels-photo-2310776.jpeg?auto=compress&w=1200&q=90"
+    alt="Mãe com bebê feliz" />
   <div class="hero-overlay"></div>
 
   <div class="hero-top">
@@ -808,6 +815,17 @@ function faq(btn) {
 function trackWpp() {
   if (typeof fbq !== 'undefined') fbq('track', 'Contact');
 }
+
+// Slideshow automático do hero — alterna entre as duas fotos a cada 5s
+(function() {
+  const imgs = [document.getElementById('hero-img-1'), document.getElementById('hero-img-2')];
+  let current = 0;
+  setInterval(function() {
+    imgs[current].classList.add('hidden');
+    current = (current + 1) % imgs.length;
+    imgs[current].classList.remove('hidden');
+  }, 5000);
+})();
 </script>
 </body>
 </html>
