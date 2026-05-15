@@ -1,0 +1,813 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salário Maternidade — Costa Cavalcanti Advogados</title>
+
+<!-- Open Graph / Meta Ads -->
+<meta property="og:title" content="Você é mãe? Descubra seu direito ao Salário Maternidade" />
+<meta property="og:description" content="Gestantes e mães podem ter direito ao Salário Maternidade pelo INSS — mesmo desempregadas. Consulta gratuita." />
+<meta property="og:image" content="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&w=1200&q=85" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_BR" />
+<meta name="description" content="Gestantes e mães podem ter direito ao Salário Maternidade pelo INSS — mesmo desempregadas. Consulta gratuita com a Costa Cavalcanti Advogados." />
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', 'SEU_PIXEL_ID_AQUI');
+fbq('track', 'PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=SEU_PIXEL_ID_AQUI&ev=PageView&noscript=1"/></noscript>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    background: #fff;
+    color: #222;
+    overflow-x: hidden;
+  }
+
+  /* ── HERO ─────────────────────────────────────────── */
+  .hero {
+    position: relative;
+    width: 100%;
+    min-height: 100svh;
+    overflow: hidden;
+  }
+
+  .hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 15%;
+  }
+
+  .hero-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to bottom,
+      rgba(26,42,74,0.55) 0%,
+      transparent 18%,
+      transparent 32%,
+      rgba(90,20,114,0.72) 55%,
+      rgba(90,20,114,0.99) 78%
+    );
+  }
+
+  .hero-top {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    padding: 24px 20px 0;
+    text-align: center;
+  }
+
+  .hero-title {
+    display: inline-block;
+    position: relative;
+  }
+
+  .hero-title-text {
+    font-size: clamp(2.4rem, 8vw, 4.5rem);
+    font-weight: 900;
+    color: #ffe082;
+    text-shadow: 0 0 30px rgba(255,224,130,0.6), 0 4px 20px rgba(0,0,0,0.7);
+    letter-spacing: 1px;
+    line-height: 1;
+    font-family: Georgia, serif;
+  }
+
+  .hero-title-line {
+    height: 3px;
+    background: linear-gradient(to right, transparent, #ffe082, transparent);
+    border-radius: 2px;
+    margin-top: 8px;
+  }
+
+  .hero-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 20px 24px 36px;
+  }
+
+  .tag {
+    display: inline-block;
+    background: rgba(255,224,130,0.18);
+    color: #ffe082;
+    font-size: 0.7rem;
+    font-weight: 700;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    border: 1px solid rgba(255,224,130,0.35);
+    letter-spacing: 0.5px;
+  }
+
+  .hero-content h1 {
+    color: #fff;
+    font-size: clamp(1.4rem, 5vw, 2.2rem);
+    font-weight: 900;
+    line-height: 1.25;
+    margin-bottom: 12px;
+  }
+
+  .hero-content h1 span { color: #ffe082; }
+
+  .hero-content h1 strong {
+    font-size: clamp(1.6rem, 6vw, 2.6rem);
+    color: #ffe082;
+    display: block;
+    margin-top: 4px;
+  }
+
+  .hero-content p {
+    color: rgba(255,255,255,0.88);
+    font-size: clamp(0.78rem, 2.5vw, 0.96rem);
+    line-height: 1.7;
+    margin-bottom: 20px;
+    max-width: 480px;
+  }
+
+  /* ── BOTÃO WHATSAPP ────────────────────────────────── */
+  .btn-wpp {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #25D366;
+    color: #fff;
+    font-size: clamp(0.82rem, 2.8vw, 1rem);
+    font-weight: 800;
+    padding: 14px 22px;
+    border-radius: 28px;
+    text-decoration: none;
+    box-shadow: 0 5px 20px rgba(37,211,102,0.5);
+    transition: transform 0.15s, box-shadow 0.15s;
+    width: 100%;
+    max-width: 360px;
+  }
+
+  .btn-wpp:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 28px rgba(37,211,102,0.6);
+  }
+
+  /* ── SEÇÃO VÍDEO ───────────────────────────────────── */
+  .video-sec {
+    background: #f9f0ff;
+    padding: 28px 20px;
+  }
+
+  .video-sec h2 {
+    color: #5a1472;
+    font-size: clamp(1rem, 3.5vw, 1.3rem);
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .video-sec p {
+    color: #888;
+    font-size: 0.8rem;
+    margin-bottom: 16px;
+  }
+
+  .video-box {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+    height: clamp(200px, 40vw, 320px);
+    background: #000;
+    max-width: 700px;
+  }
+
+  .video-box video {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .video-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(90,20,114,0.45), rgba(26,10,40,0.75));
+  }
+
+  .video-text {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .vt-title {
+    color: #ffe082;
+    font-size: clamp(1rem, 3.5vw, 1.4rem);
+    font-weight: 900;
+    line-height: 1.3;
+    animation: fadeUp 0.8s ease both;
+  }
+
+  .vt-divider {
+    width: 40px;
+    height: 2px;
+    background: #ffe082;
+    border-radius: 2px;
+    animation: fadeUp 0.8s ease 0.3s both;
+    opacity: 0;
+  }
+
+  .vt-body {
+    color: #fff;
+    font-size: clamp(0.72rem, 2.2vw, 0.88rem);
+    line-height: 1.7;
+    animation: fadeUp 0.8s ease 0.5s both;
+    opacity: 0;
+  }
+
+  .vt-cta {
+    background: rgba(37,211,102,0.9);
+    color: #fff;
+    font-size: clamp(0.72rem, 2vw, 0.85rem);
+    font-weight: 700;
+    padding: 10px 20px;
+    border-radius: 22px;
+    animation: fadeUp 0.8s ease 0.8s both;
+    opacity: 0;
+  }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(14px); }
+    to   { opacity: 1; transform: translateY(0); }
+  }
+
+  /* ── FAQ ───────────────────────────────────────────── */
+  .faq-sec {
+    background: #fff;
+    padding: 28px 20px;
+  }
+
+  .faq-sec h2 {
+    color: #5a1472;
+    font-size: clamp(1rem, 3.5vw, 1.3rem);
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .faq-desc {
+    color: #999;
+    font-size: 0.78rem;
+    margin-bottom: 16px;
+  }
+
+  .faq-btn {
+    width: 100%;
+    text-align: left;
+    background: #f9f0ff;
+    border: none;
+    border-radius: 10px;
+    padding: 15px 16px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 8px;
+    transition: background 0.2s;
+  }
+
+  .faq-btn.active { background: #5a1472; }
+
+  .faq-btn .qt {
+    color: #3a0a50;
+    font-size: clamp(0.78rem, 2.5vw, 0.9rem);
+    font-weight: 700;
+  }
+
+  .faq-btn.active .qt { color: #fff; }
+
+  .faq-btn .arr {
+    color: #9b3fad;
+    font-size: 0.75rem;
+    transition: transform 0.3s;
+    flex-shrink: 0;
+  }
+
+  .faq-btn.active .arr {
+    color: #ffe082;
+    transform: rotate(180deg);
+  }
+
+  .faq-ans {
+    display: none;
+    background: #fdf5ff;
+    border-radius: 0 0 10px 10px;
+    margin-top: -8px;
+    margin-bottom: 8px;
+  }
+
+  .faq-ans.open { display: block; }
+
+  .faq-ans-inner {
+    padding: 16px;
+  }
+
+  .faq-ans-inner p {
+    color: #444;
+    font-size: clamp(0.74rem, 2.2vw, 0.88rem);
+    line-height: 1.7;
+    margin-bottom: 12px;
+  }
+
+  .faq-ans-inner ul {
+    color: #444;
+    font-size: clamp(0.73rem, 2.2vw, 0.86rem);
+    line-height: 2;
+    padding-left: 18px;
+    margin-bottom: 14px;
+  }
+
+  .aviso {
+    color: #e65c00 !important;
+    font-size: 0.78rem !important;
+  }
+
+  /* ── QUEM SE ENQUADRA ──────────────────────────────── */
+  .who-sec {
+    background: #fff;
+    padding: 28px 20px;
+    border-top: 8px solid #f9f0ff;
+  }
+
+  .who-sec h2 {
+    color: #5a1472;
+    font-size: clamp(1rem, 3.5vw, 1.3rem);
+    font-weight: 800;
+    margin-bottom: 4px;
+  }
+
+  .who-sec > p {
+    color: #999;
+    font-size: 0.78rem;
+    margin-bottom: 16px;
+  }
+
+  .who-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 8px;
+    margin-bottom: 16px;
+  }
+
+  @media (min-width: 600px) {
+    .who-grid { grid-template-columns: 1fr 1fr; }
+  }
+
+  .who-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px;
+    background: #f9f0ff;
+    border-radius: 10px;
+  }
+
+  .who-item .ico { font-size: 1.4rem; }
+
+  .who-item .txt {
+    color: #3a0a50;
+    font-size: clamp(0.76rem, 2.4vw, 0.9rem);
+    font-weight: 600;
+  }
+
+  .who-note {
+    background: #fff3e0;
+    border-left: 3px solid #ff9800;
+    border-radius: 0 8px 8px 0;
+    padding: 12px 14px;
+  }
+
+  .who-note p {
+    color: #7a4f00;
+    font-size: 0.78rem;
+    line-height: 1.6;
+  }
+
+  /* ── COMO FUNCIONA ─────────────────────────────────── */
+  .steps-sec {
+    background: #5a1472;
+    padding: 28px 20px;
+  }
+
+  .steps-sec h2 {
+    color: #fff;
+    font-size: clamp(1rem, 3.5vw, 1.3rem);
+    font-weight: 800;
+    margin-bottom: 24px;
+  }
+
+  .step {
+    display: flex;
+    gap: 16px;
+    padding-bottom: 22px;
+  }
+
+  .step:last-child { padding-bottom: 0; }
+
+  .step-col {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .step-num {
+    width: 34px;
+    height: 34px;
+    background: #ffe082;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    color: #5a1472;
+    font-size: 0.9rem;
+    font-weight: 800;
+  }
+
+  .step-num.done {
+    background: #c9f0d4;
+    color: #1a7a3a;
+    font-size: 1.1rem;
+  }
+
+  .step-line {
+    width: 2px;
+    flex: 1;
+    background: rgba(255,255,255,0.2);
+    margin-top: 6px;
+    min-height: 24px;
+  }
+
+  .step-lbl {
+    color: #ffe082;
+    font-size: clamp(0.8rem, 2.5vw, 0.96rem);
+    font-weight: 700;
+    padding-top: 5px;
+  }
+
+  .step-lbl.done { color: #c9f0d4; }
+
+  .step-dsc {
+    color: rgba(255,255,255,0.72);
+    font-size: clamp(0.72rem, 2vw, 0.84rem);
+    margin-top: 4px;
+  }
+
+  /* ── CTA FINAL ─────────────────────────────────────── */
+  .cta-sec {
+    background: #fff;
+    padding: 36px 24px;
+    text-align: center;
+  }
+
+  .cta-sec .ct {
+    color: #5a1472;
+    font-size: clamp(1.1rem, 4vw, 1.5rem);
+    font-weight: 900;
+    margin-bottom: 8px;
+  }
+
+  .cta-sec .cs {
+    color: #999;
+    font-size: 0.82rem;
+    margin-bottom: 22px;
+  }
+
+  /* ── BOTÃO FLUTUANTE ───────────────────────────────── */
+  .float-btn {
+    position: fixed;
+    bottom: 24px;
+    right: 18px;
+    z-index: 999;
+  }
+
+  .pulse-ring {
+    position: absolute;
+    background: #25D366;
+    border-radius: 40px;
+    opacity: 0;
+    animation: pulseRing 2s ease-in-out infinite;
+  }
+
+  .pulse-ring:nth-child(1) { inset: -8px; animation-delay: 0s; }
+  .pulse-ring:nth-child(2) { inset: -16px; animation-delay: 0.6s; }
+
+  @keyframes pulseRing {
+    0%   { opacity: 0.25; transform: scale(1); }
+    100% { opacity: 0; transform: scale(1.3); }
+  }
+
+  .float-a {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: #25D366;
+    color: #fff;
+    padding: 13px 20px;
+    border-radius: 32px;
+    text-decoration: none;
+    box-shadow: 0 5px 24px rgba(37,211,102,0.65), 0 0 0 3px rgba(37,211,102,0.2);
+    border: 2px solid rgba(255,255,255,0.3);
+    position: relative;
+    z-index: 1;
+    white-space: nowrap;
+    transition: transform 0.15s;
+  }
+
+  .float-a:hover { transform: scale(1.04); }
+
+  .float-lsm {
+    font-size: 0.55rem;
+    opacity: 0.88;
+    display: block;
+  }
+
+  .float-llg {
+    font-size: 0.82rem;
+    font-weight: 900;
+    display: block;
+  }
+
+  /* ── RESPONSIVO DESKTOP ────────────────────────────── */
+  @media (min-width: 768px) {
+    .hero { min-height: 90vh; }
+
+    .hero-content {
+      max-width: 600px;
+      margin: 0 auto;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .video-sec,
+    .faq-sec,
+    .who-sec,
+    .steps-sec,
+    .cta-sec {
+      padding-left: 10%;
+      padding-right: 10%;
+    }
+
+    .video-box { max-width: 100%; }
+  }
+
+  @media (min-width: 1200px) {
+    .video-sec,
+    .faq-sec,
+    .who-sec,
+    .steps-sec,
+    .cta-sec {
+      padding-left: 20%;
+      padding-right: 20%;
+    }
+  }
+</style>
+</head>
+<body>
+
+<!-- ── HERO ─────────────────────────────────────────── -->
+<section class="hero">
+  <img class="hero-img"
+    src="https://images.pexels.com/photos/3662847/pexels-photo-3662847.jpeg?auto=compress&w=1200&q=90"
+    alt="Gestante sorrindo" />
+  <div class="hero-overlay"></div>
+
+  <div class="hero-top">
+    <div class="hero-title">
+      <div class="hero-title-text">Você é mãe?</div>
+      <div class="hero-title-line"></div>
+    </div>
+  </div>
+
+  <div class="hero-content">
+    <div class="tag">✨ BENEFÍCIO INSS</div>
+    <h1>
+      Você pode ter direito ao
+      <strong>Salário Maternidade</strong>
+    </h1>
+    <p>Muitas mães têm direito e não sabem — mesmo desempregadas. Fale com nossa equipe gratuitamente.</p>
+    <a class="btn-wpp" href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade." target="_blank" rel="noopener" onclick="trackWpp()">
+      💬 Verificar Meu Direito — Grátis
+    </a>
+  </div>
+</section>
+
+<!-- ── VÍDEO ─────────────────────────────────────────── -->
+<section class="video-sec">
+  <h2>🎬 Veja o que outras mães conquistaram</h2>
+  <p>Descubra como é simples verificar seu direito</p>
+  <div class="video-box">
+    <video autoplay muted loop playsinline src="video-gestantes.mp4"></video>
+    <div class="video-overlay"></div>
+    <div class="video-text">
+      <div class="vt-title">Gestantes desempregadas<br>também podem ter direito!</div>
+      <div class="vt-divider"></div>
+      <div class="vt-body">
+        Com histórico de contribuição no INSS,<br>
+        você pode receber até <strong style="color:#ffe082;">4 meses</strong> de benefício<br>
+        — em muitos casos, <strong style="color:#ffe082;">mais de R$ 7.000</strong>
+      </div>
+      <a class="vt-cta btn-wpp" style="width:auto;max-width:none;font-size:0.78rem;padding:10px 18px;"
+        href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade."
+        target="_blank" rel="noopener" onclick="trackWpp()">
+        💬 Descubra seu direito — é gratuito
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── FAQ ───────────────────────────────────────────── -->
+<section class="faq-sec">
+  <h2>Tire suas dúvidas</h2>
+  <p class="faq-desc">Clique na pergunta para ver a resposta</p>
+
+  <button class="faq-btn" onclick="faq(this)">
+    <span class="qt">🍼 O que é o Salário Maternidade?</span>
+    <span class="arr">▼</span>
+  </button>
+  <div class="faq-ans">
+    <div class="faq-ans-inner">
+      <p>O Salário Maternidade é pago pelo INSS para mães que tiveram filho, adotaram uma criança ou sofreram aborto não criminoso. Pode durar <strong>120 dias</strong> ou mais, dependendo do caso.</p>
+      <a class="btn-wpp" href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade." target="_blank" rel="noopener" onclick="trackWpp()">
+        💬 Quero Pedir o Salário Maternidade →
+      </a>
+    </div>
+  </div>
+
+  <button class="faq-btn" onclick="faq(this)">
+    <span class="qt">✅ Quem tem direito?</span>
+    <span class="arr">▼</span>
+  </button>
+  <div class="faq-ans">
+    <div class="faq-ans-inner">
+      <p>Podem se enquadrar:</p>
+      <ul>
+        <li>Mães com carteira assinada (CLT)</li>
+        <li>Autônomas e MEI</li>
+        <li>Donas de casa que contribuem com o INSS</li>
+        <li>Agricultoras e trabalhadoras rurais</li>
+        <li>Gestantes desempregadas</li>
+      </ul>
+      <p class="aviso">⚖️ Cada caso é analisado individualmente.</p>
+      <a class="btn-wpp" href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade." target="_blank" rel="noopener" onclick="trackWpp()">
+        💬 Quero Pedir o Salário Maternidade →
+      </a>
+    </div>
+  </div>
+
+  <button class="faq-btn" onclick="faq(this)">
+    <span class="qt">💰 Qual o valor do Salário Maternidade?</span>
+    <span class="arr">▼</span>
+  </button>
+  <div class="faq-ans">
+    <div class="faq-ans-inner">
+      <p>O valor varia conforme cada situação:</p>
+      <ul>
+        <li><strong>CLT:</strong> equivale ao salário que recebia</li>
+        <li><strong>Autônoma / MEI:</strong> com base nas contribuições</li>
+        <li><strong>Segurada especial (rural):</strong> 1 salário mínimo</li>
+        <li><strong>Desempregada:</strong> pode receber até 4 meses de Salário Maternidade</li>
+      </ul>
+      <a class="btn-wpp" href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade." target="_blank" rel="noopener" onclick="trackWpp()">
+        💬 Quero Pedir o Salário Maternidade →
+      </a>
+    </div>
+  </div>
+
+  <button class="faq-btn" onclick="faq(this)">
+    <span class="qt">📬 Como funciona o recebimento?</span>
+    <span class="arr">▼</span>
+  </button>
+  <div class="faq-ans">
+    <div class="faq-ans-inner">
+      <p>Após análise e entrada no INSS, o pagamento é feito <strong>mensalmente</strong> por até <strong>120 dias</strong>, direto na conta cadastrada. Nossa equipe cuida de todo o processo por você.</p>
+      <a class="btn-wpp" href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade." target="_blank" rel="noopener" onclick="trackWpp()">
+        💬 Quero Pedir o Salário Maternidade →
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ── QUEM PODE SE ENQUADRAR ───────────────────────── -->
+<section class="who-sec">
+  <h2>Quem pode se enquadrar?</h2>
+  <p>Consulte nossa equipe para analisar o seu caso.</p>
+  <div class="who-grid">
+    <div class="who-item"><span class="ico">👩‍💼</span><span class="txt">Mãe com carteira assinada (CLT)</span></div>
+    <div class="who-item"><span class="ico">🧾</span><span class="txt">Autônoma ou MEI</span></div>
+    <div class="who-item"><span class="ico">🏠</span><span class="txt">Dona de casa que contribui com o INSS</span></div>
+    <div class="who-item"><span class="ico">🌾</span><span class="txt">Agricultora / trabalhadora rural</span></div>
+    <div class="who-item"><span class="ico">📋</span><span class="txt">Gestantes desempregadas</span></div>
+  </div>
+  <div class="who-note">
+    <p>⚖️ <strong>Cada situação é diferente.</strong> Nossa equipe analisa o seu caso individualmente, sem compromisso.</p>
+  </div>
+</section>
+
+<!-- ── COMO FUNCIONA ─────────────────────────────────── -->
+<section class="steps-sec">
+  <h2>Como funciona?</h2>
+  <div class="step">
+    <div class="step-col">
+      <div class="step-num">1</div>
+      <div class="step-line"></div>
+    </div>
+    <div>
+      <div class="step-lbl">Consulta gratuita</div>
+      <div class="step-dsc">Você nos conta sua situação pelo WhatsApp</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-col">
+      <div class="step-num">2</div>
+      <div class="step-line"></div>
+    </div>
+    <div>
+      <div class="step-lbl">Análise do seu caso</div>
+      <div class="step-dsc">Nossa equipe verifica sua situação com atenção</div>
+    </div>
+  </div>
+  <div class="step">
+    <div class="step-col">
+      <div class="step-num done">✓</div>
+    </div>
+    <div>
+      <div class="step-lbl done">Orientação completa</div>
+      <div class="step-dsc">Se houver direito, cuidamos de tudo por você</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── CTA FINAL ─────────────────────────────────────── -->
+<section class="cta-sec">
+  <p class="ct">Você pode ter esse direito.</p>
+  <p class="cs">Fale agora — rápido, gratuito e sem compromisso.</p>
+  <a class="btn-wpp" style="margin:0 auto;"
+    href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade."
+    target="_blank" rel="noopener" onclick="trackWpp()">
+    💬 Falar pelo WhatsApp →
+  </a>
+</section>
+
+<!-- ── BOTÃO FLUTUANTE ───────────────────────────────── -->
+<div class="float-btn">
+  <div class="pulse-ring"></div>
+  <div class="pulse-ring"></div>
+  <a class="float-a"
+    href="https://wa.me/5582991814407?text=Ol%C3%A1!%20Quero%20pedir%20o%20Sal%C3%A1rio%20Maternidade."
+    target="_blank" rel="noopener" onclick="trackWpp()">
+    <span style="font-size:1.3rem;">💬</span>
+    <div>
+      <span class="float-lsm">Fale Agora</span>
+      <span class="float-llg">WhatsApp →</span>
+    </div>
+  </a>
+</div>
+
+<script>
+function faq(btn) {
+  const ans = btn.nextElementSibling;
+  const isOpen = ans.classList.contains('open');
+  document.querySelectorAll('.faq-ans').forEach(a => a.classList.remove('open'));
+  document.querySelectorAll('.faq-btn').forEach(b => b.classList.remove('active'));
+  if (!isOpen) {
+    ans.classList.add('open');
+    btn.classList.add('active');
+    btn.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+  }
+}
+
+function trackWpp() {
+  if (typeof fbq !== 'undefined') fbq('track', 'Contact');
+}
+</script>
+</body>
+</html>
